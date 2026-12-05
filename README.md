@@ -58,25 +58,6 @@ Pipeline orientada a objetos para inspeção, validação, limpeza, tratamento e
 
 [Conheça o projeto](https://github.com/victorfortune/projeto-avaliativo-m1-saude-cardiovascular)
 
-### 📊 Estatísticas
-
-<p>
-  <img
-    align="left"
-    alt="GitHub Stats"
-    height="180"
-    src="https://github-readme-stats.vercel.app/api?username=victorfortune&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
-  />
-
-  <img
-    align="left"
-    alt="Linguagens mais utilizadas"
-    height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=victorfortune&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
-  />
-</p>
-
-<br clear="both"/>
 
 ### 🌐 Contato
 
