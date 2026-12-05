@@ -65,9 +65,6 @@ Pipeline orientada a objetos para inspeção, validação, limpeza, tratamento e
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mr-fortune-victor/)
 
-git add README.md
-git commit -m "Add GitHub profile statistics"
-git push origin main
 
 ### 🎯 Objetivo profissional
 
