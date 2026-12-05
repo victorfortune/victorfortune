@@ -6,24 +6,6 @@ Me chamo Victor da Silva Teixeira, tenho 29 anos e sou natural de Ipatinga, Mina
 
 Sou apaixonado por tecnologia, inteligência artificial, resolução de problemas e análise de dados. Busco transformar dados em informações estratégicas, desenvolver soluções inteligentes e evoluir continuamente como profissional.
 
-### 📊 Estatísticas do GitHub
-
-<div align="center">
-
-
-  
-
-</div>
-
-<div align="center">
-
-  <img
-    src="https://streak-stats.demolab.com/?user=victorfortune&theme=tokyonight&locale=pt_BR"
-    alt="GitHub Streak"
-  />
-
-</div>
-
 
 
 ### 🤖 Linguagens e Tecnologias
@@ -82,6 +64,32 @@ Pipeline orientada a objetos para inspeção, validação, limpeza, tratamento e
 ### 🌐 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mr-fortune-victor/)
+
+### 📊 Estatísticas do GitHub
+
+<div align="center">
+
+  <img
+    height="180em"
+    src="https://github-readme-stats.vercel.app/api?username=victorfortune&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+  />
+
+  <img
+    height="180em"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=victorfortune&theme=tokyonight&layout=compact&custom_title=Linguagens&langs_count=8"
+  />
+
+</div>
+
+<div align="center">
+
+  <img
+    src="https://streak-stats.demolab.com/?user=victorfortune&theme=tokyonight&locale=pt_BR"
+    alt="GitHub Streak"
+  />
+
+</div>
+
 
 ### 🎯 Objetivo profissional
 
