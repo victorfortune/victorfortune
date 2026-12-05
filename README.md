@@ -11,7 +11,7 @@ Sou apaixonado por tecnologia, inteligência artificial, resolução de problema
 <div align="center">
 
 
-  />
+  
 
 </div>
 
